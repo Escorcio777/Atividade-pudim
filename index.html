@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pudim — A sobremesa mais amada do Brasil</title>
+  <meta name="description" content="Uma homenagem moderna ao clássico pudim brasileiro: história, curiosidades e compartilhamento." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #fff8f0;
+      --caramel: #b35a2e;
+      --caramel-dark: #7a3416;
+      --text: #2b2b2b;
+      --muted: #6b6b6b;
+      --card: #ffffff;
+      --accent: #f6c28b;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, sans-serif;
+      color: var(--text);
+      background: linear-gradient(180deg, #fff8f0, #ffe9d6);
+    }
+
+    header {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 20px;
+      background: radial-gradient(circle at top, #fff3e0, #ffd9b3);
+    }
+
+    .hero {
+      max-width: 900px;
+    }
+
+    .hero h1 {
+      font-family: "Playfair Display", serif;
+      font-size: 3.5rem;
+      margin-bottom: 10px;
+      color: var(--caramel-dark);
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      color: var(--muted);
+      margin-bottom: 30px;
+    }
+
+    .hero img {
+      width: 100%;
+      max-width: 380px;
+      border-radius: 18px;
+      box-shadow: 0 25px 50px rgba(0,0,0,.18);
+    }
+
+    section {
+      padding: 80px 20px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      font-family: "Playfair Display", serif;
+      font-size: 2.2rem;
+      color: var(--caramel-dark);
+      margin-bottom: 20px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 10px 25px rgba(0,0,0,.08);
+      transition: transform .25s ease;
+    }
+
+    .card:hover { transform: translateY(-6px); }
+
+    .card h3 {
+      margin-top: 0;
+      color: var(--caramel);
+    }
+
+    .share {
+      text-align: center;
+      padding: 60px 20px;
+      background: linear-gradient(90deg, #ffd9b3, #ffc089);
+    }
+
+    .share button {
+      border: none;
+      margin: 8px;
+      padding: 14px 22px;
+      border-radius: 999px;
+      font-weight: 600;
+      cursor: pointer;
+      background: var(--caramel);
+      color: white;
+      transition: .2s;
+    }
+
+    .share button:hover { background: var(--caramel-dark); }
+
+    footer {
+      background: #3b1d0f;
+      color: #ffe9d6;
+      text-align: center;
+      padding: 30px 20px;
+      font-size: .9rem;
+    }
+
+    footer a { color: #ffd9b3; text-decoration: none; }
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="hero">
+      <h1>Pudim</h1>
+      <p>A sobremesa clássica que conquistou gerações de brasileiros</p>
+      <img src="imgpudim.jpg" alt="Pudim brasileiro" />
+    </div>
+  </header>
+
+  <section>
+    <div class="container">
+      <h2>História do Pudim</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Origem Europeia</h3>
+          <p>O pudim surgiu em Portugal, derivado de receitas conventuais feitas com ovos e açúcar. Com a colonização, a sobremesa chegou ao Brasil e ganhou novas variações.</p>
+        </div>
+        <div class="card">
+          <h3>Adaptação Brasileira</h3>
+          <p>No Brasil, o leite condensado substituiu ingredientes tradicionais, criando o famoso pudim de leite condensado, hoje símbolo da culinária nacional.</p>
+        </div>
+        <div class="card">
+          <h3>Popularização</h3>
+          <p>Durante o século XX, tornou‑se presença obrigatória em almoços de domingo e celebrações familiares, consolidando-se como uma das sobremesas favoritas do país.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#fff3e0">
+    <div class="container">
+      <h2>Curiosidades</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Textura Perfeita</h3>
+          <p>O segredo do pudim cremoso está no cozimento em banho‑maria, que garante consistência suave e uniforme. Porem caso queira o gostinho da camada açucarada, vai de cada vontade. </p>
+        </div>
+        <div class="card">
+          <h3>Sem Furinhos?</h3>
+          <p>Os furinhos aparecem quando há muito ar na mistura ou temperatura alta demais. Para um pudim liso, misture delicadamente.</p>
+        </div>
+        <div class="card">
+          <h3>Dia do Pudim</h3>
+          <p>No Brasil, o dia 22 de maio é celebrado informalmente como o Dia do Pudim por fãs da sobremesa nas redes sociais.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="share">
+    <h2>Compartilhe essa paixão</h2>
+    <button onclick="share('facebook')">Facebook</button>
+    <button onclick="share('twitter')">Twitter</button>
+    <button onclick="share('whatsapp')">WhatsApp</button>
+  </div>
+
+  <footer>
+    <p>Projeto acadêmico — Releitura moderna de pudim.com.br</p>
+    <p>Desenvolvido por Arthur Escorcio Alves — Engenharia de Software</p>
+  </footer>
+
+  <script>
+    function share(platform) {
+      const url = encodeURIComponent(window.location.href);
+      const text = encodeURIComponent("Veja esse site sobre pudim 🍮");
+      let link = "";
+
+      if (platform === "facebook") link = `https://www.facebook.com/sharer/sharer.php?u=${url}`;
+      if (platform === "twitter") link = `https://twitter.com/intent/tweet?url=${url}&text=${text}`;
+      if (platform === "whatsapp") link = `https://wa.me/?text=${text}%20${url}`;
+
+      window.open(link, "_blank");
+    }
+  </script>
+</body>
+</html>
